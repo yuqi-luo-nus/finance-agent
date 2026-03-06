@@ -1,27 +1,25 @@
-# Finance Agent (DeepSeek + LangGraph + Tavily)
+# Finance Agent
 
-An agentic financial research assistant built with:
+Agentic financial research assistant built with:
+
 - DeepSeek
 - LangGraph
 - Tavily
+- Python
 
 ## Features
+
 - Search latest company news
 - Extract financial metrics
-- Compute simple growth analysis
-- Fact check extracted numbers
+- Compute growth analysis
+- Fact-check extracted numbers
 - Generate markdown investment memo
+
+## Architecture
+
+Research Node → Summarize Node → Audit Node → Writer Node
 
 ## Setup
 
-1. Create and activate virtual environment
-2. Install dependencies:
-   pip install -r requirements.txt
-3. Copy `.env.example` to `.env`
-4. Fill in:
-   - DEEPSEEK_API_KEY
-   - TAVILY_API_KEY
-
-## Run
-
-python agent.py
+```bash
+pip install -r requirements.txt
