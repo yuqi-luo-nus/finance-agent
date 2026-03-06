@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-core
+langchain-deepseek
+tavily-python
+python-dotenv
+pandas
+pydantic
+jupyter
+ipykernel
